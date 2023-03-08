@@ -1,5 +1,4 @@
 Vamos começar implementando a classe Quadra e o método cadastrarQuadra:
-
 `
 public class Quadra {
     private String nome;

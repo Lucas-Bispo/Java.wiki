@@ -1,4 +1,4 @@
-`
+<pre><code>
 public class Quadra {
     private String nome;
     private String tipo;
@@ -44,5 +44,4 @@ public class Quadra {
         setValorMinuto(valorMinuto);
     }
 }
-
-`
+</code></pre>

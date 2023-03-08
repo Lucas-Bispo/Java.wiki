@@ -59,3 +59,12 @@ public class Locatario {
     }
 }
 `
+Agora, vamos implementar o método verificarIdade na classe Locatario:
+
+`public boolean verificarIdade() {
+    LocalDate hoje = LocalDate.now();
+    int idade = hoje.getYear() - dataNascimento.getYear();
+    return idade >= 18;
+}
+`
+

@@ -1,6 +1,7 @@
 Vamos começar implementando a classe Quadra e o método cadastrarQuadra:
 
-`public class Quadra {
+`
+public class Quadra {
     private String nome;
     private String tipo;
     private double valorMinuto;
@@ -45,4 +46,5 @@ Vamos começar implementando a classe Quadra e o método cadastrarQuadra:
         setValorMinuto(valorMinuto);
     }
 }
+
 `

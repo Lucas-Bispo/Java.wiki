@@ -1,3 +1,1 @@
 Vamos começar implementando a classe Quadra e o método cadastrarQuadra:
-
-Agora, vamos implementar a classe Locatario e o método cadastrarLocatario:

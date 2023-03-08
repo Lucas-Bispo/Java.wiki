@@ -1,0 +1,7 @@
+<pre><code>
+public boolean verificarIdade() {
+    LocalDate hoje = LocalDate.now();
+    int idade = hoje.getYear() - dataNascimento.getYear();
+    return idade >= 18;
+}
+</code></pre>
